@@ -11,7 +11,7 @@
     <groupId>com.okcl</groupId>
     <artifactId>springboot-seed</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>pico-stat-backend</name>
+    <name>springboot-seed</name>
     <description>springboot-seed</description>
     <properties>
         <java.version>17</java.version>
