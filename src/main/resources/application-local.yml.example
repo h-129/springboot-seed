@@ -1,0 +1,29 @@
+# ============================================
+# 本地开发环境配置文件
+# 使用前请复制此文件为 application-local.yml
+# 命令: cp application-local.yml.example application-local.yml
+# ============================================
+
+spring:
+  # 数据源配置
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root              # 修改为你的数据库用户名
+    password: your_password     # 修改为你的数据库密码
+    url: jdbc:mysql://localhost:3306/your_database_name?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai&useSSL=false
+  
+  # Redis 配置（可选，如果不需要 Redis 可以注释掉）
+  data:
+    redis:
+      host: localhost           # 修改为你的 Redis 地址
+      port: 6379
+      password:                 # 如果有密码则填写，没有则留空
+      database: 0               # 使用的数据库编号
+
+# 日志级别配置
+logging:
+  level:
+    cn.okcl.seed:
+      controller: info
+      service: debug
+      mapper: debug
