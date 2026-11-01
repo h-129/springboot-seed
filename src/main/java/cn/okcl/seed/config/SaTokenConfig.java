@@ -17,7 +17,8 @@ public class SaTokenConfig implements WebMvcConfigurer {
                 .addPathPatterns("/**")
                 .excludePathPatterns(
                         "/user/login",// 用户登录
-                        "/common/**"// 通用接口
+                        "/common/**",// 通用接口
+                        "/auth/wx/**"// 微信授权接口
                 )
                 // OPTIONS 请求放行，CORS 请求
                 .excludePathPatterns(HttpMethod.OPTIONS.toString());
